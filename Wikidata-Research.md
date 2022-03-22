@@ -1,4 +1,3 @@
-# WIP, will update as my research continues.
 ### Wikidata
 ##### What is it?
 > Wikidata is a free secondary database which supports the Wikimedia movement. It contains structured data which is then utilized by other wikis (or anyone in the world). [**Read more about it here.**](https://www.wikidata.org/wiki/Wikidata:Introduction)
