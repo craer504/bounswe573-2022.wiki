@@ -1,1 +1,1 @@
-Welcome to the bounswe573-2022 wiki!
+This wiki was created for the SWE573 assignments.
