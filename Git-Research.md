@@ -1,5 +1,3 @@
-# WIP, will update as my research continues.
----
 ##### What is git?
 > It's a source code management / version control tool with the [**branch**](https://git-scm.com/about/branching-and-merging) feature. [**Read more here**](https://git-scm.com/about). 
 ---
