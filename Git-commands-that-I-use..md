@@ -4,7 +4,7 @@
 ##### What is the basic git workflow?
 > Isolate your work, do you work, pull updates from other people and share your work.
 ---
-##### Basic commands for practical usage:
+##### Commands that I use frequently.
 * Start: 
   * [**init**](https://git-scm.com/docs/git-init)
   * [**clone**](https://git-scm.com/docs/git-clone)
@@ -18,15 +18,17 @@
 * Update:
   * [**push**](https://git-scm.com/docs/git-push)
   * [**pull**](https://git-scm.com/docs/git-pull)
+* Remove:
+  * [**rm**](https://git-scm.com/docs/git-rm)
 ---
-##### What is an ID?
-> It's a checksum of the combination of *content*, *author*, *date*, *log* and *previous commit ID* and it's basically used to check if the data is still the same. **Every ID is unique!**
+##### Some notes about git:
+> ID is a checksum of the combination of *content*, *author*, *date*, *log* and *previous commit ID*, basically used to check if the data is still the same. **Every ID is unique!**
 ---
-##### What is the staging area?
-> This is a temporary space where we add or remove files that will be in our next commit.
+> Staging area is a temporary space where we add or remove files that will be in our next commit.
 ---
-##### Some notes:
-* Every ID is unique.
-* Every commit is unique.
-* Commits never change.
+> Every ID is unique.
+---
+> Every commit is unique.
+---
+> Commits never change.
 ---
